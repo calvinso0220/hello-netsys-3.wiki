@@ -27,3 +27,10 @@ Done.
    1. Beijing
    1. Shanghai
 1. Singapore
+
+```python
+def func():
+  print "Hello"
+  print "World"
+  pass
+```
