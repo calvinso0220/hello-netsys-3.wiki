@@ -11,3 +11,8 @@ second
 ###### Eliab  
 
 Eliab
+
+> This is a comment for Eliab's thesis.
+Write chapter 1 and chapter 2.
+
+Done.
