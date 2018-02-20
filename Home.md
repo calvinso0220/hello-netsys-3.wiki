@@ -22,8 +22,8 @@ Done.
 * Burundi
 
 1. Korea
-1. Japan
-1. China
+2. Japan
+3. China
   1. Beijing
-  1. Shanghai
-1. Singapore
+  2. Shanghai
+4. Singapore
