@@ -40,4 +40,4 @@ def func():
 
 ***text***
 
-This is a sentence including `printf("hello world")` code.
+This is a sentence including `python def func():` code.
