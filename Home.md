@@ -39,3 +39,5 @@ def func():
 
 
 ***text***
+
+This is a sentence including `printf("hello world")` code.
