@@ -42,4 +42,6 @@ def func():
 
 This is a sentence including `python def func():` code.
 
+[GOOGLE](http://www.google.com)
+
 ![twilight](https://github.com/unicorn.png =100x20 "twilight")
