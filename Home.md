@@ -16,3 +16,11 @@ Eliab
 Write chapter 1 and chapter 2.
 
 Done.
+
+* Rwanda
+* Uganda
+* Burundi
+
+1. Korea
+2. Japan
+3. China
