@@ -44,4 +44,4 @@ This is a sentence including `python def func():` code.
 
 [GOOGLE](http://www.google.com)
 
-![twilight](https://github.com/unicorn.png =100x20 "twilight")
+![twilight](https://github.com/unicorn.png | width=100)
